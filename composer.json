@@ -1,5 +1,12 @@
 {
     "require": {
         "flightphp/core": "^3.18"
+
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "api/src/"
+        }
+
     }
 }
